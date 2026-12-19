@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Anime Edit Wheel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Anime Edit Wheel</h1>
+    <p class="subtitle">Spin to generate your next edit idea</p>
+
+    <!-- Progress -->
+    <div class="progress">
+      <div class="step active" id="step1">1. Character</div>
+      <div class="step" id="step2">2. Style</div>
+      <div class="step" id="step3">3. Funk</div>
+    </div>
+
+    <!-- Wheel -->
+    <div class="wheel-container">
+      <div class="pointer"></div>
+      <canvas id="wheel" width="340" height="340"></canvas>
+    </div>
+
+    <button id="spinBtn" class="spin-btn">SPIN</button>
+
+    <!-- Current selection -->
+    <div class="current-result" id="currentResult">
+      Press SPIN to start
+    </div>
+
+    <!-- Final result -->
+    <div class="final-box" id="finalBox" style="display:none;">
+      <h2>Your Edit Idea</h2>
+      <p id="finalText"></p>
+      <button id="restartBtn" class="spin-btn">Spin Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
